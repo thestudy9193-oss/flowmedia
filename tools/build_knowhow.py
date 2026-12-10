@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "knowhow" / "posts"
 OUT = ROOT / "knowhow"
-SITE = "https://flowmedia-three.vercel.app"
+SITE = "https://scalemaker-two.vercel.app"
 KAKAO = "https://open.kakao.com/o/sjnvncAi"
 
 
