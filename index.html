@@ -824,7 +824,7 @@
     .btn-cta-white:hover { opacity: .9; transform: translateY(-2px); }
 
     /* ── FOOTER (deep/black) ─────────── */
-    footer { background: var(--deep); padding: 64px 40px 40px; }
+    footer { background: var(--deep); padding: 64px 40px 110px; }
     .footer-inner {
       max-width: 1100px; margin: 0 auto;
       display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
@@ -852,6 +852,9 @@
       display: flex; justify-content: space-between; align-items: center;
     }
     .footer-bottom p { font-size: 12px; color: rgba(252,252,252,.35); }
+    .footer-bottom .f-biz { line-height: 1.7; text-align: right; }
+    .footer-bottom .f-biz span { white-space: nowrap; }
+    @media (max-width: 768px) { .footer-bottom .f-biz { text-align: center; } }
 
     /* ── FLOATING KAKAO ─────────────── */
     .floating-kakao {
@@ -1209,6 +1212,7 @@
     <div class="vid-filters fade-up">
       <button class="vid-filter active" data-filter="all">전체</button>
       <button class="vid-filter" data-filter="전문직">전문직</button>
+      <button class="vid-filter" data-filter="병원">병원</button>
       <button class="vid-filter" data-filter="뷰티">뷰티</button>
       <button class="vid-filter" data-filter="반려동물">반려동물</button>
       <button class="vid-filter" data-filter="생활용품">생활용품</button>
@@ -1216,6 +1220,48 @@
       <button class="vid-filter" data-filter="외식">외식</button>
     </div>
     <div class="vid-grid fade-up">
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="DghcJ-huPqN">
+          <img src="portfolio/ig_DghcJ-huPqN.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="DgZt0kPhMNA">
+          <img src="portfolio/ig_DgZt0kPhMNA.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="DgPaqRaJE2V">
+          <img src="portfolio/ig_DgPaqRaJE2V.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="DgHsTbWh567">
+          <img src="portfolio/ig_DgHsTbWh567.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="Df8pEGWM9bp">
+          <img src="portfolio/ig_Df8pEGWM9bp.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
+      <div class="vid-card" data-cat="병원">
+        <div class="vid-thumb" data-ig="Df1q7zTI1XP">
+          <img src="portfolio/ig_Df1q7zTI1XP.jpg" alt="치과 원장 릴스" loading="lazy">
+          <div class="vid-overlay"><div class="vid-play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+          <span class="vid-cat-label">병원</span>
+        </div>
+      </div>
       <div class="vid-card" data-cat="전문직">
         <div class="vid-thumb" data-id="TW68fUT6e6c">
           <img src="https://img.youtube.com/vi/TW68fUT6e6c/hqdefault.jpg" alt="건축사 숏폼" loading="lazy">
@@ -1726,7 +1772,7 @@
   </div>
   <div class="footer-bottom">
     <p>© 2025 플로우 미디어. All rights reserved.</p>
-    <p>오라마케팅 · 대표 김이슬 · 서울 강남구 청담동 112-18 402호</p>
+    <p class="f-biz"><span>상호 스케일메이커</span> | <span>대표 김이슬</span> | <span>사업자등록번호 548-11-03126</span><br><span>서울특별시 강남구 도산대로99길 50-2 4층</span> | <span>010-8174-7760</span> | <span>scalemaker123@gmail.com</span></p>
   </div>
 </footer>
 
