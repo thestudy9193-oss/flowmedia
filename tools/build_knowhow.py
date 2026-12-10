@@ -173,7 +173,7 @@ def page(title, desc, canonical, body, extra_head="", depth=1, og_image=None):
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(desc)}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{og_image or SITE + '/링크 공유용 배너.png'}">
+  <meta property="og:image" content="{og_image or SITE + '/og-scalemaker.jpg'}">
   <meta name="twitter:card" content="summary_large_image">
   {extra_head}
   <link rel="preconnect" href="https://fonts.googleapis.com">
