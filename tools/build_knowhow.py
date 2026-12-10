@@ -183,7 +183,7 @@ def page(title, desc, canonical, body, extra_head="", depth=1, og_image=None):
 </head>
 <body>
 <nav>
-  <a class="logo" href="{up}"><img src="{up}로고 엠블럼.png" alt="">플로우<em>미디어</em></a>
+  <a class="logo" href="{up}"><img src="{up}로고 엠블럼.png" alt="">스케일<em>메이커</em></a>
   <ul>
     <li><a href="{up}#service">서비스</a></li>
     <li><a href="{up}#portfolio">포트폴리오</a></li>
@@ -193,7 +193,7 @@ def page(title, desc, canonical, body, extra_head="", depth=1, og_image=None):
   <a href="{KAKAO}" target="_blank" class="nav-cta">무료 상담</a>
 </nav>
 {body}
-<footer>© 플로우미디어 · 릴스 · 쇼츠 · 유튜브 숏폼 영상 전문 대행사</footer>
+<footer>© 스케일메이커 · 릴스 · 쇼츠 · 유튜브 숏폼 영상 전문 대행사</footer>
 </body>
 </html>
 """
@@ -224,13 +224,13 @@ def build():
                 f'width="1280" height="720"></figure>') if p["image"] else ""
         ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article",'
               f'"headline":{json_str(p["title"])},"description":{json_str(p["description"])},'
-              f'"datePublished":"{p["date"]}",' + (f'"image":"{img_abs}",' if img_abs else "") + f'"author":{{"@type":"Organization","name":"플로우미디어"}},'
-              f'"publisher":{{"@type":"Organization","name":"플로우미디어"}},"mainEntityOfPage":"{url}"}}</script>')
+              f'"datePublished":"{p["date"]}",' + (f'"image":"{img_abs}",' if img_abs else "") + f'"author":{{"@type":"Organization","name":"스케일메이커"}},'
+              f'"publisher":{{"@type":"Organization","name":"스케일메이커"}},"mainEntityOfPage":"{url}"}}</script>')
         body = f"""<main class="wrap">
   <article>
     <p class="eyebrow">{html.escape(p['category'])}</p>
     <h1 class="page">{html.escape(p['title'])}</h1>
-    <p class="meta">{fmt_date(p['date'])} · 플로우미디어</p>
+    <p class="meta">{fmt_date(p['date'])} · 스케일메이커</p>
     {hero}
     <div class="post">
 {p['html']}
@@ -244,7 +244,7 @@ def build():
   </article>
 </main>"""
         (d / "index.html").write_text(
-            page(f"{p['title']} | 플로우미디어 노하우", p["description"], url, body, ld, depth=2, og_image=img_abs), encoding="utf-8")
+            page(f"{p['title']} | 스케일메이커 노하우", p["description"], url, body, ld, depth=2, og_image=img_abs), encoding="utf-8")
 
     # 삭제·draft 된 글의 옛 폴더 정리(생성물만: index.html 하나뿐인 폴더)
     for d in OUT.iterdir():
@@ -255,7 +255,7 @@ def build():
 
     # 목록
     cards = "\n".join(f"""    <a class="card" href="{p['slug']}/">
-      <div class="thumb">{f'<img src="images/{html.escape(p["image"])}" alt="{html.escape(p["title"])}" loading="lazy">' if p["image"] else "FLOW"}</div>
+      <div class="thumb">{f'<img src="images/{html.escape(p["image"])}" alt="{html.escape(p["title"])}" loading="lazy">' if p["image"] else "SCALE"}</div>
       <div class="body">
         <span class="tag">{html.escape(p['category'])}</span>
         <h2>{html.escape(p['title'])}</h2>
@@ -271,8 +271,8 @@ def build():
   {grid}
 </main>"""
     (OUT / "index.html").write_text(
-        page("노하우 | 플로우미디어 숏폼 마케팅 인사이트",
-             "숏폼·릴스·쇼츠 마케팅 노하우와 현장 인사이트를 플로우미디어가 정리합니다.",
+        page("노하우 | 스케일메이커 숏폼 마케팅 인사이트",
+             "숏폼·릴스·쇼츠 마케팅 노하우와 현장 인사이트를 스케일메이커가 정리합니다.",
              f"{SITE}/knowhow/", body), encoding="utf-8")
 
     # 사이트맵

@@ -5,17 +5,17 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18251102994');</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조 | 플로우미디어 노하우</title>
+  <title>유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조 | 스케일메이커 노하우</title>
   <meta name="description" content="쇼츠대행 PD가 정리한 유튜브 쇼츠 길이 정하는 기준과 구성법. 끝까지 보게 만들고 다시 보게 만드는 루프 구조까지 실무 노하우로 설명합니다.">
   <link rel="canonical" href="https://flowmedia-three.vercel.app/knowhow/shorts-length-structure/">
   <link rel="icon" href="../../로고 엠블럼.png">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조 | 플로우미디어 노하우">
+  <meta property="og:title" content="유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조 | 스케일메이커 노하우">
   <meta property="og:description" content="쇼츠대행 PD가 정리한 유튜브 쇼츠 길이 정하는 기준과 구성법. 끝까지 보게 만들고 다시 보게 만드는 루프 구조까지 실무 노하우로 설명합니다.">
   <meta property="og:url" content="https://flowmedia-three.vercel.app/knowhow/shorts-length-structure/">
   <meta property="og:image" content="https://flowmedia-three.vercel.app/knowhow/images/shorts-length-structure.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조","description":"쇼츠대행 PD가 정리한 유튜브 쇼츠 길이 정하는 기준과 구성법. 끝까지 보게 만들고 다시 보게 만드는 루프 구조까지 실무 노하우로 설명합니다.","datePublished":"2026-10-05","image":"https://flowmedia-three.vercel.app/knowhow/images/shorts-length-structure.jpg","author":{"@type":"Organization","name":"플로우미디어"},"publisher":{"@type":"Organization","name":"플로우미디어"},"mainEntityOfPage":"https://flowmedia-three.vercel.app/knowhow/shorts-length-structure/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조","description":"쇼츠대행 PD가 정리한 유튜브 쇼츠 길이 정하는 기준과 구성법. 끝까지 보게 만들고 다시 보게 만드는 루프 구조까지 실무 노하우로 설명합니다.","datePublished":"2026-10-05","image":"https://flowmedia-three.vercel.app/knowhow/images/shorts-length-structure.jpg","author":{"@type":"Organization","name":"스케일메이커"},"publisher":{"@type":"Organization","name":"스케일메이커"},"mainEntityOfPage":"https://flowmedia-three.vercel.app/knowhow/shorts-length-structure/"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@ footer{border-top:1px solid var(--hairline);padding:32px 24px;text-align:center;
 </head>
 <body>
 <nav>
-  <a class="logo" href="../../"><img src="../../로고 엠블럼.png" alt="">플로우<em>미디어</em></a>
+  <a class="logo" href="../../"><img src="../../로고 엠블럼.png" alt="">스케일<em>메이커</em></a>
   <ul>
     <li><a href="../../#service">서비스</a></li>
     <li><a href="../../#portfolio">포트폴리오</a></li>
@@ -95,10 +95,10 @@ footer{border-top:1px solid var(--hairline);padding:32px 24px;text-align:center;
   <article>
     <p class="eyebrow">영상 기획</p>
     <h1 class="page">유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조</h1>
-    <p class="meta">2026.10.05 · 플로우미디어</p>
+    <p class="meta">2026.10.05 · 스케일메이커</p>
     <figure class="hero"><img src="../images/shorts-length-structure.jpg" alt="유튜브 쇼츠에 맞는 영상 길이와 구성, 반복 시청을 부르는 루프 구조" width="1280" height="720"></figure>
     <div class="post">
-<p>"쇼츠는 몇 초로 만들어야 하나요?" 영상 제작 상담에서 가장 자주 받는 질문 중 하나입니다. 정답부터 말씀드리면, 정해진 최적 길이는 없고 <strong>내용이 끝나는 지점이 곧 영상의 길이</strong>입니다. 플로우미디어가 쇼츠대행을 진행할 때도 길이를 먼저 정하지 않고, 전달할 메시지를 먼저 정한 뒤 길이를 맞춥니다.</p>
+<p>"쇼츠는 몇 초로 만들어야 하나요?" 영상 제작 상담에서 가장 자주 받는 질문 중 하나입니다. 정답부터 말씀드리면, 정해진 최적 길이는 없고 <strong>내용이 끝나는 지점이 곧 영상의 길이</strong>입니다. 스케일메이커가 쇼츠대행을 진행할 때도 길이를 먼저 정하지 않고, 전달할 메시지를 먼저 정한 뒤 길이를 맞춥니다.</p>
 <p>오늘은 쇼츠의 길이를 판단하는 기준과, 끝까지 보고 다시 보게 만드는 구성법을 정리해 드립니다.</p>
 <h2>길이보다 중요한 건 '끝까지 보는 비율'</h2>
 <p>짧은 영상이 무조건 유리한 것은 아닙니다. 짧아도 중간에 넘겨지면 소용이 없고, 조금 길어도 끝까지 본다면 좋은 영상입니다. 그래서 길이를 정할 때는 이렇게 질문해 보세요.</p>
@@ -133,6 +133,6 @@ footer{border-top:1px solid var(--hairline);padding:32px 24px;text-align:center;
     <a class="back" href="../">← 노하우 목록</a>
   </article>
 </main>
-<footer>© 플로우미디어 · 릴스 · 쇼츠 · 유튜브 숏폼 영상 전문 대행사</footer>
+<footer>© 스케일메이커 · 릴스 · 쇼츠 · 유튜브 숏폼 영상 전문 대행사</footer>
 </body>
 </html>
