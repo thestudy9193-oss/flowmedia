@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "knowhow" / "posts"
 OUT = ROOT / "knowhow"
 SITE = "https://scalemaker-two.vercel.app"
-KAKAO = "https://open.kakao.com/o/sjnvncAi"
+KAKAO = "https://pf.kakao.com/_RxnxmIX/chat"
 
 
 # ── frontmatter + 최소 마크다운 ─────────────────────────
